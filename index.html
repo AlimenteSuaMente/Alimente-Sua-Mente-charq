@@ -1,0 +1,941 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Alimente Sua Mente - Neuro Nutrição</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+    <link rel="icon" href="logoback.png" type="image/png">
+</head>
+<a href="https://docs.google.com/forms/d/e/1FAIpQLSehwJj2p0a_LsOuDnmgg8gdARK5YoTcSGaO8vhYeboJnVUwfg/viewform" target="_blank" class="floating-form-btn">
+    📝 Responda o formulário
+</a>
+<body>
+    <header>
+        <nav class="container">
+            <a href="#" class="logo" onclick="showPage('home')">
+                <img src="logoback.png" alt="Logo Desktop" class="logo-image desktop-logo">
+                <img src="logotext.png" alt="Logo Mobile" class="logo-image mobile-logo">
+            </a>
+            <!-- Botão hambúrguer para celular -->
+            <button class="menu-toggle" aria-label="Abrir menu" aria-expanded="false" aria-controls="primary-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </button>
+
+            <ul class="nav-links" id="primary-menu">
+                <li><a href="#" onclick="showPage('home')" id="nav-home" class="active">Início</a></li>
+                <li><a href="#" onclick="showPage('sono')" id="nav-sono">Sono</a></li>
+                <li><a href="#" onclick="showPage('telas')" id="nav-telas">Uso de Telas</a></li>
+                <li><a href="#" onclick="showPage('atividade')" id="nav-atividade">Atividades Física</a></li>
+                <li><a href="#" onclick="showPage('quiz')" id="nav-quiz">Quiz</a></li>
+                <li><a href="#" onclick="showPage('referencias')" id="nav-referencias">Referências</a></li>
+
+            </ul>
+        </nav>
+    </header>
+
+    <main class="container">
+        <!-- Página Inicial -->
+        <div id="home" class="page active">
+            <section class="hero">
+                <div class="badge">🧠 Ciência da Neuro Nutrição</div>
+                <h1>Alimente Sua Mente</h1>
+                <p>Descubra como a alimentação pode transformar seu desempenho cognitivo, memória e bem-estar mental
+                    através da ciência da neuro nutrição.</p>
+                <a href="#" class="btn btn-primary"
+                    onclick="document.getElementById('neuro-section').scrollIntoView({behavior: 'smooth'})">Explore o
+                    Conteúdo</a>
+                <a href="#" class="btn btn-secondary" onclick="showPage('quiz')">Faça nosso Quiz</a>
+            </section>
+
+            <section id="neuro-section">
+                <div class="card">
+                    <div class="divseparada">
+                        <div>
+                            <h2 class="neuroh2">O que é Neuro<br> Nutrição?</h2>
+                        </div>
+                        <div style="text-align: center;">
+                            <img src="neuronutri.jpeg" alt="Neuro Nutrição" class="page-image">
+                        </div>
+                    </div>
+                    <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">
+                        A neuro nutrição é a área da ciência que estuda como a alimentação influencia diretamente o
+                        funcionamento do cérebro e do sistema nervoso. Mais do que apenas manter o corpo saudável, a
+                        maneira como comemos pode afetar a memória, o foco, a concentração, o humor e até a nossa
+                        capacidade de aprender.
+                        <br><br>
+                        Alimentos ricos em vitaminas, minerais, gorduras boas e antioxidantes ajudam a proteger os
+                        neurônios, melhorar a comunicação entre as células cerebrais e garantir que o cérebro tenha
+                        energia suficiente para funcionar bem durante o dia.
+                        <br><br>
+                        Já uma alimentação pobre em nutrientes ou rica em alimentos ultraprocessados pode causar cansaço
+                        mental, dificuldade de atenção, ansiedade e até queda no desempenho escolar ou profissional. Por
+                        isso, conhecer a neuro nutrição é um passo essencial para quem quer estudar melhor, ter mais
+                        clareza mental e cuidar da saúde da mente a longo prazo.
+                    </p>
+                </div>
+            </section>
+
+          <section class="grid">
+    <!-- CARD: Foco -->
+    <div class="problem-card" id="card-foco">
+        <div class="problem-icon">👁️</div>
+        <h3>Falta de Foco e Concentração</h3>
+        <p>A deficiência de nutrientes como ômega-3, vitaminas B e magnésio pode afetar a função cognitiva.</p>
+        <div class="nutrientes">
+            <b>Como os nutrientes atuam:</b><br>
+            • Ômega-3: comunicação entre neurônios.<br>
+            • Vitaminas B: produção de neurotransmissores.<br>
+            • Magnésio: regula atividade cerebral.
+        </div>
+        <div>
+            <b>Exemplos de refeições:</b><br>
+            - Café da manhã: Ovos mexidos com espinafre + pão integral com abacate.<br>
+            - Almoço: Salmão grelhado com brócolis e arroz integral.<br>
+            - Lanche: Nozes com iogurte natural.
+        </div>
+    </div>
+
+    <!-- CARD: Ansiedade -->
+    <div class="problem-card" id="card-ansiedade">
+        <div class="problem-icon">❤️</div>
+        <h3>Ansiedade e Estresse</h3>
+        <p>Alimentos ricos em triptofano ajudam na produção de serotonina, trazendo relaxamento e bem-estar.</p>
+        <div class="nutrientes">
+            <b>Como os nutrientes atuam:</b><br>
+            • Triptofano: precursor da serotonina.<br>
+            • Magnésio: relaxante natural.<br>
+            • Ômega-3: modula resposta ao estresse.
+        </div>
+        <div>
+            <b>Exemplos de refeições:</b><br>
+            - Jantar: Frango com batata doce e folhas verdes.<br>
+            - Lanche: Banana + pasta de amendoim + leite.<br>
+            - Antes de dormir: Chá de camomila com sementes de abóbora.
+        </div>
+    </div>
+
+    <!-- CARD: Memória -->
+    <div class="problem-card" id="card-memoria">
+        <div class="problem-icon">🧠</div>
+        <h3>Dificuldade de Memória</h3>
+        <p>Antioxidantes, colina e ômega-3 ajudam na proteção dos neurônios e na memória de longo prazo.</p>
+        <div class="nutrientes">
+            <b>Como os nutrientes atuam:</b><br>
+            • Antioxidantes: combatem radicais livres.<br>
+            • Colina: essencial para memória.<br>
+            • Ômega-3 (DHA): melhora plasticidade sináptica.
+        </div>
+        <div>
+            <b>Exemplos de refeições:</b><br>
+            - Café da manhã: Aveia com frutas vermelhas e chia.<br>
+            - Almoço: Salada colorida com azeite de oliva.<br>
+            - Lanche: Chocolate amargo com amêndoas.
+        </div>
+    </div>
+
+    <!-- CARD: Cansaço -->
+    <div class="problem-card" id="card-cansaco">
+        <div class="problem-icon">⚡</div>
+        <h3>Cansaço Físico</h3>
+        <p>Dieta equilibrada com carboidratos complexos, proteínas e hidratação ajuda a manter energia estável.</p>
+        <div class="nutrientes">
+            <b>Como os nutrientes atuam:</b><br>
+            • Carboidratos complexos: energia gradual.<br>
+            • Proteínas: recuperação muscular.<br>
+            • Ferro e B12: oxigenação.<br>
+            • Hidratação: essencial.
+        </div>
+        <div>
+            <b>Exemplos de refeições:</b><br>
+            - Café da manhã: Mingau de aveia com frutas e sementes.<br>
+            - Almoço: Lentilha + arroz integral + frango + salada.<br>
+            - Lanche: Frutas com iogurte e castanhas.<br>
+            - Hidratação: Água, água de coco, chás.
+        </div>
+    </div>
+</section>
+</div>
+    
+
+            
+        </div>
+
+        <!-- Página Sono -->
+        <div id="sono" class="page">
+            <!-- Conteúdo da página Sono -->
+            <section class="hero">
+                <div class="badge">😴 Ciência do Sono</div>
+                <h1>A Importância do Sono para <br>
+                    a Neuro Nutrição</h1>
+                <p>Entenda como o sono influencia diretamente o funcionamento do seu cérebro e como a nutrição pode
+                    otimizar sua qualidade de descanso.</p>
+            </section>
+
+            <section id="neuro-section">
+                <div class="card">
+                    <div class="divseparada">
+                        <div>
+                            <h2 class="neuroh2">Fisiologia do Sono</h2>
+                        </div>
+                        <div style="text-align: center;">
+                            <img src="sono.jpeg" alt="Qualidade do Sono" class="page-image">
+                        </div>
+                    </div>
+                    <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">
+                        O sono é um estado de diminuição da consciência, redução dos movimentos musculares esqueléticos
+                        e
+                        lentificação do metabolismo. Ele desempenha uma função restauradora vital e um papel crucial na
+                        consolidação da memória.
+                    </p>
+                    <p style="margin-bottom: 1.5rem;">
+                        É um processo neuroquímico orquestrado, envolvendo centros cerebrais promotores do sono e do
+                        despertar. A propensão ao sono depende de dois fatores principais: a quantidade acumulada de
+                        privação de sono e a fase do relógio circadiano (que aumenta o sono à noite).
+                    </p>
+                    <div
+                        style="background: linear-gradient(135deg, rgba(25, 118, 210, 0.1), rgba(156, 39, 176, 0.1)); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #1976d2;">
+                        <p style="font-weight: 600; margin-bottom: 0.5rem;">💡 Fato Importante:</p>
+                        <p>Neurotransmissores controlam o ciclo sono-vigília. Neurônios no tronco cerebral produzem
+                            serotonina e noradrenalina, que mantêm algumas partes do cérebro ativas enquanto estamos
+                            acordados. Os níveis de adenosina se elevam na corrente sanguínea enquanto estamos
+                            acordados,
+                            causando sonolência.</p>
+                    </div>
+                </div>
+
+
+                <h2>Estágios do Sono</h2>
+                <p style="text-align: center; font-size: 1.1rem; color: #666; margin-bottom: 2rem;">
+                    Compreenda as diferentes fases do sono e sua importância para a recuperação cerebral
+                </p>
+
+                <div class="grid">
+                    <div class="card"
+                        style="background: linear-gradient(135deg, rgba(25, 118, 210, 0.05), rgba(25, 118, 210, 0.1));">
+                        <div style="text-align: center; margin-bottom: 1.5rem;">
+                            <div
+                                style="display: inline-block; background: linear-gradient(45deg, #1976d2, #1565c0); color: white; padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold;">
+                                NREM</div>
+                        </div>
+                        <h3 style="text-align: center; color: #1976d2;">Estágios NREM (Não-REM)</h3>
+
+                        <div
+                            style="background: rgba(255,255,255,0.8); padding: 1rem; border-radius: 8px; margin-bottom: 1rem; border-left: 4px solid #1976d2;">
+                            <h4 style="color: #333; margin-bottom: 0.5rem;">Estágio 1</h4>
+                            <p style="font-size: 0.9rem;">Superficial e fugaz, com ondas de baixa amplitude e frequência
+                                (ondas teta). Caracteriza-se por movimentos oculares lentos e atividade muscular mais
+                                lenta.</p>
+                        </div>
+
+                        <div
+                            style="background: rgba(255,255,255,0.8); padding: 1rem; border-radius: 8px; margin-bottom: 1rem; border-left: 4px solid #1976d2;">
+                            <h4 style="color: #333; margin-bottom: 0.5rem;">Estágio 2</h4>
+                            <p style="font-size: 0.9rem;">Os movimentos oculares param, e as ondas cerebrais tornam-se
+                                mais lentas, com a presença de Complexos K e fusos de sono.</p>
+                        </div>
+
+                        <div
+                            style="background: rgba(255,255,255,0.8); padding: 1rem; border-radius: 8px; margin-bottom: 1rem; border-left: 4px solid #1976d2;">
+                            <h4 style="color: #333; margin-bottom: 0.5rem;">Estágio 3</h4>
+                            <p style="font-size: 0.9rem;">Ondas extremamente lentas (0,3 a 2 Hz), conhecidas como ondas
+                                delta, intercaladas por ondas menores e mais rápidas.</p>
+                        </div>
+
+                        <div
+                            style="background: rgba(255,255,255,0.8); padding: 1rem; border-radius: 8px; border-left: 4px solid #1976d2;">
+                            <h4 style="color: #333; margin-bottom: 0.5rem;">Estágio 4</h4>
+                            <p style="font-size: 0.9rem;">Predominantemente ondas delta. É o estágio mais difícil de
+                                acordar, sem movimento ocular ou atividade muscular.</p>
+                        </div>
+                    </div>
+
+                    <div class="card"
+                        style="background: linear-gradient(135deg, rgba(156, 39, 176, 0.05), rgba(233, 30, 99, 0.1));">
+                        <div style="text-align: center; margin-bottom: 1.5rem;">
+                            <div
+                                style="display: inline-block; background: linear-gradient(45deg, #9c27b0, #e91e63); color: white; padding: 0.5rem 1rem; border-radius: 20px; font-weight: bold;">
+                                REM</div>
+                        </div>
+                        <h3 style="text-align: center; color: #9c27b0;">Estágio REM</h3>
+                        <p style="text-align: center; color: #9c27b0; font-weight: 500; margin-bottom: 1.5rem;">Rapid
+                            Eye Movement</p>
+
+                        <div
+                            style="background: rgba(255,255,255,0.8); padding: 1rem; border-radius: 8px; margin-bottom: 1rem;">
+                            <h4 style="color: #333; margin-bottom: 1rem;">Características principais:</h4>
+                            <ul style="list-style: none; padding: 0;">
+                                <li style="margin-bottom: 0.5rem;">• Respiração mais rápida, irregular e superficial
+                                </li>
+                                <li style="margin-bottom: 0.5rem;">• Frequência cardíaca e pressão arterial variáveis
+                                </li>
+                                <li style="margin-bottom: 0.5rem;">• Atonia muscular (exceto diafragma e músculos
+                                    oculomotores)</li>
+                                <li style="margin-bottom: 0.5rem;">• Movimentos oculares rápidos</li>
+                                <li>• Sonhos bizarros e ilógicos</li>
+                            </ul>
+                        </div>
+
+                        <div
+                            style="background: linear-gradient(135deg, rgba(156, 39, 176, 0.1), rgba(233, 30, 99, 0.1)); padding: 1rem; border-radius: 8px; border-left: 4px solid #9c27b0;">
+                            <p style="font-size: 0.9rem;"><strong>Timing:</strong> O primeiro período de sono REM ocorre
+                                cerca de 70 a 90 minutos após o início do sono. À medida que a noite avança, os períodos
+                                de sono REM aumentam.</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <div class="card"
+                style="background: linear-gradient(135deg, rgba(56, 142, 60, 0.05), rgba(25, 118, 210, 0.05));">
+               
+                <h2 style="text-align: center;">Ciclo Completo do Sono</h2>
+
+                <div class="grid"
+                    style="grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); text-align: center;">
+                    <div style="background: rgba(255,255,255,0.8); padding: 2rem; border-radius: 10px;">
+                        <div style="font-size: 2.5rem; font-weight: bold; color: #1976d2; margin-bottom: 0.5rem;">90-110
+                        </div>
+                        <div style="font-size: 0.9rem; color: #666; margin-bottom: 0.5rem;">minutos</div>
+                        <div style="font-weight: 500;">Duração do ciclo completo</div>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.8); padding: 2rem; border-radius: 10px;">
+                        <div style="font-size: 2.5rem; font-weight: bold; color: #388e3c; margin-bottom: 0.5rem;">50%
+                        </div>
+                        <div style="font-size: 0.9rem; color: #666; margin-bottom: 0.5rem;">do tempo</div>
+                        <div style="font-weight: 500;">Estágio 2</div>
+                    </div>
+                    <div style="background: rgba(255,255,255,0.8); padding: 2rem; border-radius: 10px;">
+                        <div style="font-size: 2.5rem; font-weight: bold; color: #9c27b0; margin-bottom: 0.5rem;">20%
+                        </div>
+                        <div style="font-size: 0.9rem; color: #666; margin-bottom: 0.5rem;">do tempo</div>
+                        <div style="font-weight: 500;">Sono REM</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+                
+                <h2 class="neuroh2">Fatores que Influenciam o Sono</h2>
+                <p style="margin-bottom: 2rem;">
+                    O sono e a vigília são influenciados por diferentes estímulos de neurotransmissores no cérebro.
+                    Alimentos e medicamentos que alteram o equilíbrio desses estímulos são capazes de afetar nosso nível
+                    de alerta, sonolência ou a qualidade do nosso sono.
+                </p>
+
+                <div class="grid">
+                    <div
+                        style="background: rgba(244, 67, 54, 0.1); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #f44336;">
+                        <h4 style="color: #d32f2f; margin-bottom: 1rem;">❌ Prejudicam o Sono</h4>
+                        <ul style="color: #d32f2f;">
+                            <li>• Bebidas cafeinadas</li>
+                            <li>• Medicamentos anorexígenos</li>
+                            <li>• Descongestionantes nasais</li>
+                            <li>• Antidepressivos (suprimem REM)</li>
+                            <li>• Cigarro (mais de 25/dia)</li>
+                            <li>• Álcool (rouba REM e estágios 3-4)</li>
+                        </ul>
+                    </div>
+
+                    <div
+                        style="background: rgba(76, 175, 80, 0.1); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #4caf50;">
+                        <h4 style="color: #388e3c; margin-bottom: 1rem;">✅ Melhoram o Sono</h4>
+                        <ul style="color: #388e3c;">
+                            <li>• Alimentos ricos em triptofano</li>
+                            <li>• Magnésio e vitaminas do complexo B</li>
+                            <li>• Rotina regular de sono</li>
+                            <li>• Ambiente adequado (escuro, silencioso)</li>
+                            <li>• Exercícios regulares (não antes de dormir)</li>
+                            <li>• Evitar telas antes de dormir</li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card"
+                style="background: linear-gradient(135deg, rgba(63, 81, 181, 0.05), rgba(156, 39, 176, 0.05));">
+             
+                <h2>Por que o Sono é Essencial?</h2>
+
+                <div class="grid">
+                    <div>
+                        <h4 style="color: #3f51b5; margin-bottom: 1rem;">Funções Restauradoras</h4>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 0.5rem;">• Reparo e regeneração dos neurônios</li>
+                            <li style="margin-bottom: 0.5rem;">• Liberação do hormônio do crescimento</li>
+                            <li style="margin-bottom: 0.5rem;">• Consolidação da memória</li>
+                            <li>• Regulação emocional</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: #f44336; margin-bottom: 1rem;">Consequências da Privação</h4>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 0.5rem;">• Incapacidade de concentração</li>
+                            <li style="margin-bottom: 0.5rem;">• Falhas de memória</li>
+                            <li style="margin-bottom: 0.5rem;">• Redução do desempenho físico</li>
+                            <li>• Alterações do humor</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div
+                    style="margin-top: 2rem; background: linear-gradient(135deg, rgba(25, 118, 210, 0.1), rgba(156, 39, 176, 0.1)); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #3f51b5;">
+                    <h4 style="color: #3f51b5; margin-bottom: 0.5rem;">💡 Insight Científico</h4>
+                    <p>A repetição padronizada de neurotransmissão (gerada durante o dia) durante o sono profundo pode
+                        ajudar a codificar memórias e melhorar o aprendizado. É durante o sono que o cérebro "organiza"
+                        as informações do dia e fortalece as conexões neurais importantes.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Página Uso de Telas -->
+        <div id="telas" class="page">
+            <section class="hero">
+                <div class="badge">📱 Uso de Telas Excessivo</div>
+                <h1>O Impacto das Telas na <br> Neuro Nutrição</h1>
+                <p>Descubra como o uso excessivo de dispositivos eletrônicos afeta o funcionamento do cérebro e como a
+                    alimentação pode ajudar a minimizar os efeitos negativos.</p>
+            </section>
+
+            <section id="neuro-section">
+                <div class="card">
+                    <div class="divseparada">
+                        <div>
+                            <h2 class="neuroh2">Uso Excessivo <br> de Telas</h2>
+                        </div>
+                        <div style="text-align: center;">
+                            <img src="telas.jpeg" alt="Uso Excessivo de Telas" class="page-image">
+                        </div>
+                    </div>
+                    <div>
+                        <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">
+                            O uso excessivo de telas refere-se ao tempo prolongado gasto em dispositivos eletrônicos
+                            como
+                            smartphones, tablets, computadores e televisões, que pode causar impactos negativos na
+                            saúde
+                            física e mental, especialmente no funcionamento cerebral.
+                        </p>
+                        <p style="margin-bottom: 1.5rem;">
+                            A exposição constante à luz azul emitida pelas telas pode interferir na produção de
+                            melatonina,
+                            hormônio responsável pela regulação do sono. Além disso, o uso excessivo pode levar à
+                            fadiga
+                            mental, dificuldades de concentração e alterações no humor.
+                        </p>
+                    </div>
+                    <div
+                        style="background: linear-gradient(135deg, rgba(244, 67, 54, 0.1), rgba(255, 152, 0, 0.1)); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #f44336;">
+                        <p style="font-weight: 600; margin-bottom: 0.5rem;">⚠️ Alerta Importante:</p>
+                        <p>Estudos mostram que o uso excessivo de telas pode alterar a estrutura e função do
+                            cérebro,
+                            afetando áreas responsáveis pela atenção, controle de impulsos e processamento
+                            emocional.</p>
+                    </div>
+                </div>
+
+
+                <h2>Impactos Neurológicos do Uso Excessivo de Telas</h2>
+                <p style="text-align: center; font-size: 1.1rem; color: #666; margin-bottom: 2rem;">
+                    Conheça os principais efeitos do tempo excessivo de tela no funcionamento cerebral
+                </p>
+
+                <div class="grid">
+                    <div class="problem-card">
+                        <div class="problem-icon">🧠</div>
+                        <h3>Alterações na Estrutura Cerebral</h3>
+                        <p>O uso excessivo de telas pode causar mudanças na massa cinzenta do cérebro, especialmente
+                            em
+                            áreas relacionadas ao controle executivo, planejamento e organização. Estudos mostram
+                            redução na espessura cortical em regiões responsáveis pelo processamento cognitivo.</p>
+                    </div>
+
+                    <div class="problem-card">
+                        <div class="problem-icon">👁️</div>
+                        <h3>Fadiga Visual e Cognitiva</h3>
+                        <p>A exposição prolongada às telas causa fadiga visual digital, caracterizada por olhos
+                            secos,
+                            visão turva e dores de cabeça. Isso também leva à fadiga cognitiva, reduzindo a
+                            capacidade
+                            de concentração e processamento de informações.</p>
+                    </div>
+
+                    <div class="problem-card">
+                        <div class="problem-icon">😴</div>
+                        <h3>Distúrbios do Sono</h3>
+                        <p>A luz azul das telas suprime a produção de melatonina, hormônio do sono. Isso resulta em
+                            dificuldades para adormecer, sono fragmentado e menor qualidade do descanso, afetando a
+                            consolidação da memória e recuperação cerebral.</p>
+                    </div>
+
+                    <div class="problem-card">
+                        <div class="problem-icon">⚡</div>
+                        <h3>Déficit de Atenção</h3>
+                        <p>O uso excessivo de telas pode levar a sintomas similares ao TDAH, incluindo dificuldade
+                            de
+                            manter atenção, hiperatividade e impulsividade. A constante estimulação digital treina o
+                            cérebro para buscar gratificação imediata.</p>
+                    </div>
+                </div>
+            </section>
+
+            <div class="card"
+                style="background: linear-gradient(135deg, rgba(76, 175, 80, 0.05), rgba(25, 118, 210, 0.05));">
+                
+                <h2>Como a Neuro Nutrição Pode Ajudar</h2>
+                <p style="margin-bottom: 2rem;">
+                    A alimentação adequada pode ajudar a minimizar os efeitos negativos do uso excessivo de telas e
+                    promover a saúde cerebral.
+                </p>
+
+                <div class="grid">
+                    <div
+                        style="background: rgba(255,255,255,0.8); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #4caf50;">
+                        <h4 style="color: #388e3c; margin-bottom: 1rem;">🫐 Antioxidantes</h4>
+                        <p style="font-size: 0.9rem;">Frutas vermelhas, cacau e chá verde ajudam a combater o estresse
+                            oxidativo causado pela exposição excessiva às telas.</p>
+                    </div>
+
+                    <div
+                        style="background: rgba(255,255,255,0.8); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #2196f3;">
+                        <h4 style="color: #1976d2; margin-bottom: 1rem;">🐟 Ômega-3</h4>
+                        <p style="font-size: 0.9rem;">Peixes gordurosos, nozes e sementes de linhaça ajudam a manter a
+                            saúde das membranas celulares e reduzir inflamação cerebral.</p>
+                    </div>
+
+                    <div
+                        style="background: rgba(255,255,255,0.8); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #ff9800;">
+                        <h4 style="color: #f57c00; margin-bottom: 1rem;">🥕 Luteína e Zeaxantina</h4>
+                        <p style="font-size: 0.9rem;">Vegetais verde-escuros como espinafre e couve protegem os olhos da
+                            luz azul e melhoram a função visual.</p>
+                    </div>
+
+                    <div
+                        style="background: rgba(255,255,255,0.8); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #9c27b0;">
+                        <h4 style="color: #7b1fa2; margin-bottom: 1rem;">🥜 Magnésio</h4>
+                        <p style="font-size: 0.9rem;">Nozes, sementes e folhas verdes ajudam a relaxar o sistema nervoso
+                            e melhorar a qualidade do sono.</p>
+                    </div>
+                </div>
+            </div>
+
+            <div class="card">
+             
+                <h2>Estratégias de Prevenção</h2>
+
+                <div class="grid">
+                    <div>
+                        <h4 style="color: #1976d2; margin-bottom: 1rem;">📱 Higiene Digital</h4>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 0.5rem;">• Regra 20-20-20: a cada 20 minutos, olhe para algo a 20
+                                pés (6m) por 20 segundos</li>
+                            <li style="margin-bottom: 0.5rem;">• Evite telas 1-2 horas antes de dormir</li>
+                            <li style="margin-bottom: 0.5rem;">• Use filtros de luz azul ou modo noturno</li>
+                            <li>• Faça pausas regulares durante o uso</li>
+                        </ul>
+                    </div>
+                    <div>
+                        <h4 style="color: #388e3c; margin-bottom: 1rem;">🍎 Alimentação Protetiva</h4>
+                        <ul style="list-style: none; padding: 0;">
+                            <li style="margin-bottom: 0.5rem;">• Consuma alimentos ricos em antioxidantes diariamente
+                            </li>
+                            <li style="margin-bottom: 0.5rem;">• Inclua fontes de ômega-3 na dieta</li>
+                            <li style="margin-bottom: 0.5rem;">• Mantenha-se hidratado</li>
+                            <li>• Evite alimentos ultraprocessados</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div
+                    style="margin-top: 2rem; background: linear-gradient(135deg, rgba(25, 118, 210, 0.1), rgba(76, 175, 80, 0.1)); padding: 1.5rem; border-radius: 10px; border-left: 4px solid #1976d2;">
+                    <h4 style="color: #1976d2; margin-bottom: 0.5rem;">🎯 Dica Prática</h4>
+                    <p>Combine uma alimentação rica em nutrientes neuroprotetores com hábitos saudáveis de uso de telas
+                        para otimizar a saúde cerebral e o desempenho cognitivo.</p>
+                </div>
+            </div>
+        </div>
+
+
+        <!-- Página Atividade Física -->
+        <div id="atividade" class="page" style="display:none">
+            <section class="hero">
+                <div class="badge">🏃‍♂️ Atividades Físicas</div>
+                <h1>A Importância da Atividade <br> Física para o Cérebro</h1>
+                <p>
+                    Entenda como o exercício regular pode melhorar a função cognitiva, a saúde mental e a longevidade
+                    cerebral.
+                </p>
+            </section>
+
+            <section id="neuro-section">
+                <div class="card">
+                    <div class="divseparada">
+                        <div>
+                            <h2 class="neuroh2">atividades <br> Física</h2>
+                        </div>
+                        <div style="text-align: center;">
+                            <img src="atividade.jpg" alt="Atividade Física" class="page-image">
+                        </div>
+                    </div>
+
+                    <p style="font-size: 1.1rem; margin-bottom: 1.5rem;">
+                        A relação intrínseca entre a atividade física e a saúde cerebral e mental tem sido cada
+                        vez mais reconhecida e validada pela ciência. Longe de ser apenas um benefício para
+                        o corpo, o exercício regular emerge como uma ferramenta poderosa para otimizar a
+                        função cognitiva, promover o bem-estar psicológico e proteger o cérebro contra o
+                        declínio relacionado à idade e a doenças neurodegenerativas. 
+                        <br>
+                        <br>Este documento
+                        explora as evidências científicas que sustentam esses benefícios, com foco em como a
+                        atividade física influencia a neuroplasticidade, a função cognitiva e a saúde mental,
+                        fornecendo uma base sólida para a compreensão de sua importância vital.
+                    </p>
+                </div>
+            </section>
+
+            <section class="detalhes">
+                <h2>Benefícios da Atividade Física para o Cérebro</h2>
+
+                <div class="beneficios-expansiveis">
+        <div class="beneficio-expansivel">
+            <button class="btn-exemplo" onclick="toggleExemplo('beneficio1')">🧩 Neuroplasticidade e Função Cognitiva</button>
+            <div class="exemplo-content" id="beneficio1">
+                <p>
+                    Estudos científicos mostram que o exercício físico regular promove a <b>neuroplasticidade</b>,
+                    a capacidade do cérebro de se adaptar e reorganizar ao longo da vida.
+                    Isso é essencial para processos como aprendizado e memória.
+                    <br><br>
+                    Exercício aeróbico aumenta fatores neurotróficos (proteínas que apoiam crescimento e
+                    diferenciação neuronal).
+                    Erickson et al. (2011) demonstraram que exercícios aeróbicos reverteram a perda de volume no
+                    hipocampo em idosos,
+                    melhorando memória e aprendizado.
+                    Tseng et al. (2011) mostraram que 3 sessões semanais de 60 minutos impactam positivamente a
+                    cognição,
+                    incluindo atenção, raciocínio e foco.
+                    <br><br>
+                    Esses achados comprovam que a atividade física é uma estratégia eficaz para otimizar e preservar
+                    a saúde cerebral ao longo da vida.
+                </p>
+            </div>
+        </div>
+
+        <div class="beneficio-expansivel">
+            <button class="btn-exemplo" onclick="toggleExemplo('beneficio2')">💚 Saúde Mental e Bem-Estar</button>
+            <div class="exemplo-content" id="beneficio2">
+                <p>
+                    A atividade física é amplamente reconhecida por seus efeitos positivos na saúde mental.
+                    O exercício libera <b>serotonina</b> e <b>endorfinas</b>, promovendo sensação de prazer e
+                    relaxamento.
+                    <br><br>
+                    Ajuda a reduzir sintomas de depressão, ansiedade e estresse.
+                    Melhora autoestima, imagem corporal e resiliência.
+                    Pode atuar como tratamento complementar em condições graves como esquizofrenia e psicose.
+                    <br><br>
+                    Portanto, além de prevenir doenças, o exercício fortalece a saúde psicológica e a qualidade de
+                    vida.
+                </p>
+            </div>
+        </div>
+
+        <div class="beneficio-expansivel">
+            <button class="btn-exemplo" onclick="toggleExemplo('beneficio3')">📋 Recomendações e Diretrizes (OMS, 2020)</button>
+            <div class="exemplo-content" id="beneficio3">
+                <p>
+                    A Organização Mundial da Saúde (OMS) destaca a importância da prática regular de exercícios
+                    para todas as idades e condições de saúde:
+                    <br><br>
+                     <b>Crianças e adolescentes (5–17 anos):</b> 60 minutos diários de atividade moderada a
+                    vigorosa, incluindo fortalecimento 3x por semana.<br>
+                    <b>Adultos (18–64 anos):</b> 150–300 min semanais de intensidade moderada ou 75–150 min
+                    vigorosa, além de fortalecimento 2x por semana.<br>
+                    <b>Idosos (65+):</b> incluir exercícios de equilíbrio e força 3x por semana.<br>
+                    <b>Gestantes:</b> 150 min semanais de intensidade moderada.<br>
+                    <b>Pessoas com condições crônicas ou deficiência:</b> recomendações adaptadas individualmente,
+                    sempre com orientação profissional.
+                    <br><br>
+                    A OMS reforça: qualquer quantidade é melhor que nenhuma, e pequenas pausas ativas já trazem
+                    benefícios.
+                </p>
+            </div>
+        </div>
+    </div>
+            </section>
+        </div>
+
+
+
+
+
+        <!-- Página Quiz -->
+        <div id="quiz" class="page" style="display:none">
+            <section class="hero" style="background: linear-gradient(135deg, #e3f2fd 60%, #e8f5e8 100%);">
+        <div class="badge">📝 Quiz Interativo</div>
+        <h1>Seus Hábitos <br> Alimentam Sua Mente?</h1>
+        <p style="font-size:1.2rem; color:#1976d2; margin-bottom:1.5rem;">
+            Descubra como seus hábitos diários podem impactar seu desempenho cognitivo e bem-estar mental.<br>
+            Responda e veja dicas personalizadas!
+        </p>
+    </section>
+    <div class="card" style="max-width:700px; margin:2rem auto;">
+        <div id="quiz-questions">
+            <div class="question">
+                        <p>1. Com que frequência você consome frutas e vegetais coloridos (folhas verdes, frutas
+                            vermelhas, brócolis, etc.)?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q1" value="0"> A) Raramente ou nunca.</label>
+                            <label><input type="radio" name="q1" value="1"> B) Algumas vezes por semana.</label>
+                            <label><input type="radio" name="q1" value="2"> C) Quase todos os dias.</label>
+                            <label><input type="radio" name="q1" value="3"> D) Em todas as refeições principais. </label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p>2. Como você descreveria seu consumo de água ao longo do dia?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q2" value="0"> A) Bebo muito pouca água, geralmente só
+                                quando sinto muita sede.</label>
+                            <label><input type="radio" name="q2" value="1"> B) Bebo alguns copos, mas sei que poderia
+                                beber mais.</label>
+                            <label><input type="radio" name="q2" value="2"> C) Bebo água regularmente, mas às vezes
+                                esqueço.</label>
+                            <label><input type="radio" name="q2" value="3"> D) Mantenho-me bem hidratado(a) e bebo água
+                                constantemente.</label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p>3. Com que frequência você consome alimentos ricos em ômega-3 (salmão, sardinha, chia,
+                            linhaça, nozes)?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q3" value="0"> A) Raramente ou nunca.</label>
+                            <label><input type="radio" name="q3" value="1"> B) Uma vez por semana.</label>
+                            <label><input type="radio" name="q3" value="2"> C) Duas a três vezes por semana.</label>
+                            <label><input type="radio" name="q3" value="3"> D) Quase todos os dias, em diversas fontes.</label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p>4. Como você lida com o estresse e a ansiedade em relação à sua alimentação?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q4" value="0"> A) Recorro a alimentos ultraprocessados,
+                                doces ou fast-food para me confortar.</label>
+                            <label><input type="radio" name="q4" value="1"> B) Às vezes como de forma impulsiva, mas
+                                tento me controlar.</label>
+                            <label><input type="radio" name="q4" value="2"> C) Tento escolher alimentos mais saudáveis,
+                                mas nem sempre consigo.</label>
+                            <label><input type="radio" name="q4" value="3"> D) Busco alimentos que comprovadamente
+                                ajudam a reduzir o estresse, como chás, frutas e vegetais. </label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p>5. Você costuma fazer lanches saudáveis entre as refeições principais?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q5" value="0"> A) Não, geralmente pulo lanches ou como
+                                qualquer coisa rápida.</label>
+                            <label><input type="radio" name="q5" value="1"> B) Às vezes, mas nem sempre são opções
+                                nutritivas.</label>
+                            <label><input type="radio" name="q5" value="2"> C) Sim, geralmente escolho frutas, iogurte
+                                ou castanhas.</label>
+                            <label><input type="radio" name="q5" value="3"> D) Sempre planejo meus lanches com opções
+                                ricas em nutrientes para manter a energia e o foco. </label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p>6. Com que frequência você consome alimentos processados ou ultraprocessados (refrigerantes,
+                            salgadinhos, fast-food)?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q6" value="3"> A) Raramente ou nunca.</label>
+                            <label><input type="radio" name="q6" value="2"> B) Algumas vezes por mês.</label>
+                            <label><input type="radio" name="q6" value="1"> C) Algumas vezes por semana.</label>
+                            <label><input type="radio" name="q6" value="0"> D) Quase todos os dias. </label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p>7. Você se preocupa em incluir proteínas magras (frango, peixe, ovos, leguminosas) em suas
+                            refeições?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q7" value="0"> A) Não, não presto atenção a isso.</label>
+                            <label><input type="radio" name="q7" value="1"> B) Às vezes, mas não é uma
+                                prioridade.</label>
+                            <label><input type="radio" name="q7" value="2"> C) Sim, tento incluir na maioria das
+                                refeições.</label>
+                            <label><input type="radio" name="q7" value="3"> D) Sempre planejo minhas refeições para
+                                garantir proteínas adequadas. </label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p>8. Como é a qualidade do seu sono em relação à sua alimentação?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q8" value="0"> A) Minha alimentação não ajuda no meu sono,
+                                muitas vezes como coisas pesadas antes de dormir.</label>
+                            <label><input type="radio" name="q8" value="1"> B) Não penso muito na relação entre
+                                alimentação e sono.</label>
+                            <label><input type="radio" name="q8" value="2"> C) Tento evitar alimentos que atrapalham o
+                                sono, como cafeína à noite.</label>
+                            <label><input type="radio" name="q8" value="3"> D) Minha alimentação é planejada para
+                                promover um sono reparador. </label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p>9. Você costuma ler os rótulos dos alimentos para verificar ingredientes e valores
+                            nutricionais?</p>
+                        <div class="options">
+                            <label><input type="radio" name="q9" value="0"> A) Raramente ou nunca.</label>
+                            <label><input type="radio" name="q9" value="1"> B) Às vezes, mas não entendo muito.</label>
+                            <label><input type="radio" name="q9" value="2"> C) Sim, tento entender o que estou
+                                consumindo.</label>
+                            <label><input type="radio" name="q9" value="3"> D) Sempre leio e faço escolhas conscientes
+                                com base nos rótulos. </label>
+                        </div>
+                    </div>
+
+                    <div class="question">
+                        <p>10. Você busca informações sobre como a alimentação pode afetar sua saúde mental e cognitiva?
+                        </p>
+                        <div class="options">
+                            <label><input type="radio" name="q10" value="0"> A) Não, não tenho interesse no
+                                assunto.</label>
+                            <label><input type="radio" name="q10" value="1"> B) Pouco, só se o assunto aparecer para
+                                mim.</label>
+                            <label><input type="radio" name="q10" value="2"> C) Sim, leio artigos e busco informações
+                                ocasionalmente.</label>
+                            <label><input type="radio" name="q10" value="3"> D) Ativamente busco conhecimento em neuro
+                                nutrição para aplicar no meu dia a dia. </label>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <button class="btn btn-primary" onclick="calculateResult()" style="margin-top:1.5rem;">Ver Resultado</button>
+        <div id="result" style="margin-top:2rem; display:none;">
+            <div id="score-badge" style="font-size:2rem; margin-bottom:1rem;"></div>
+            <h3 id="score-title" style="margin-bottom:0.5rem;"></h3>
+            <p id="feedback-text"></p>
+        </div>
+    </div>
+</div>
+
+
+        <!-- Página Referências -->
+        <div id="referencias" class="page" style="display:none">
+            <section class="hero">
+                <div class="badge">📚 Referências Científicas</div>
+                <h1>Referências Bibliográficas</h1>
+            </section>
+            <section>
+                <div class="card"
+                    style="background: linear-gradient(135deg, rgba(25, 118, 210, 0.05), rgba(56, 142, 60, 0.05));">
+                    <h2>Estudos Científicos e Referências</h2>
+                    <p style="text-align: center; font-size: 1.1rem; margin-bottom: 2rem;">
+                        Nosso conteúdo é embasado em pesquisas e estudos científicos rigorosos
+                    </p>
+
+                    <!-- Podcasts e artigos -->
+                    <div
+                        style="background: rgba(255,255,255,0.8); padding: 1.5rem; border-radius: 10px; margin-bottom: 1.5rem; border-left: 4px solid #1976d2;">
+                        <h4 style="color: #1976d2; margin-bottom: 0.5rem;">📻 Podcast Científico</h4>
+                        <p><strong>Neuronutrição com Danielle Lodetti - Episódio 01.</strong> Disponível em:<a
+                                href="https://www.youtube.com/watch?v=ONGHWYd-vg0" target="_blank"
+                                style="color: #d13824; text-decoration: none;">Neuronutrição com Danielle Lodetti</a>.</p>
+                    </div>
+
+                    <div
+                        style="background: rgba(255,255,255,0.8); padding: 1.5rem; border-radius: 10px; margin-bottom: 1.5rem; border-left: 4px solid #388e3c;">
+                        <h4 style="color: #388e3c; margin-bottom: 0.5rem;">📄 Artigo Científico</h4>
+                        <p><strong>Neuro Nutrição na depressão e transtorno de ansiedade.</strong> Disponível em: <a
+                                href="https://rsdjournal.org/index.php/rsd/article/view/24454/21344" target="_blank"
+                                style="color: #1976d2; text-decoration: none;">RSD Journal</a>.</p>
+                    </div>
+
+                    <!-- Referências separadas -->
+
+
+                    <div
+                        style="background: rgba(255,255,255,0.8); padding: 1.5rem; border-radius: 10px; margin-bottom: 1.5rem; border-left: 4px solid #388e3c;">
+                        <h4 style="color: #388e3c; margin-bottom: 0.5rem;">💻 Sites Científicos</h4>
+                        <p><strong>Como a atividade física protege o cérebro?</strong> 
+                            Disponível em:
+                            <a href="https://www.gov.br/saude/pt-br/assuntos/saude-brasil/eu-quero-me-exercitar/noticias/2022/como-a-atividade-fisica-protege-o-cerebro"
+                                target="_blank" style="color: #1976d2; text-decoration: none;">GOV BR</a>
+                        </p>
+
+                        
+                       <br>
+                        <p><strong>Exercise training increases size of
+                            hippocampus and improves memory.</strong>  Disponível em:
+                            <a href="https://www.pnas.org/doi/10.1073/pnas.1015950108" target="_blank"
+                                style="color: #1976d2; text-decoration: none;">PNAS ORG</a>
+                        </p>
+                        <br>
+                        
+                        
+                        <p><strong>The effectiveness of exercise on improving
+                            cognitive function in older people: a systematic review.</strong>   Disponível em:
+                            <a href="https://journals.lww.com/jnr-twna/FullText/2011/06000/The_Effectiveness_of_Exercise_on_Improving.7.aspx"
+                                target="_blank" style="color: #4caf50; text-decoration: none;">JNR</a>
+                        </p>
+
+                      <br>
+                       
+                        <p><strong> Domain-specific physical activity and mental
+                            health: a meta-analysis.</strong> Disponível
+                            em:
+                            <a href="https://www.sciencedirect.com/science/article/pii/S0749379716306894"
+                                target="_blank" style="color: #ff9800; text-decoration: none;">Science Direct</a>
+                        </p>
+
+                      
+                        <br>
+                        <p><strong>Physical activity and mental health: a
+                            systematic review.</strong> Disponível em:
+                            <a href="https://www.sciencedirect.com/science/article/pii/S175529661100003X"
+                                target="_blank" style="color: #9c27b0; text-decoration: none;">Science Direct</a>
+                        </p>
+
+                       
+                       <br>
+                        <p><strong> WHO guidelines on physical activity and
+                            sedentary behaviour.</strong> Disponível em:
+                            <a href="https://www.who.int/publications/i/item/9789240015128" target="_blank"
+                                style="color: #9e9e9e; text-decoration: none;">WHO</a>
+                        </p>
+                    </div>
+            </section>
+        </div>
+
+
+        <footer>
+            <div class="container">
+                <h3>Alimente Sua Mente</h3>
+                <p>Transformando vidas através da neuro nutrição baseada em ciência</p>
+                <p>Descubra como a alimentação pode potencializar seu desempenho cognitivo.</p>
+                <div class="footer-links">
+                    <a href="#" onclick="showPage('home')">Início</a>
+                    <a href="#" onclick="showPage('sono')">Sono</a>
+                    <a href="#" onclick="showPage('telas')">Uso de Telas</a>
+                    <a href="#" onclick="showPage('atividade')">Atividades Física</a>
+                    <a href="#" onclick="showPage('quiz')">Quiz</a>
+                    <a href="#" onclick="showPage('referencias')">Referências</a>
+                </div>
+                <div style="border-top: 1px solid rgba(255,255,255,0.2); padding-top: 1rem; margin-top: 2rem;">
+                    <p style="font-size: 0.9rem; opacity: 0.8;">© 2025 Alimente Sua Mente. Todos os direitos reservados.
+                    </p>
+                    <p style="font-size: 0.8rem; opacity: 0.6; margin-top: 0.5rem;">Desenvolvido com foco em neuro
+                        nutrição
+                        e bem-estar cognitivo</p>
+                </div>
+            </div>
+        </footer>
+</body>
+
+</html>
